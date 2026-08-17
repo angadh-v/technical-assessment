@@ -7,7 +7,10 @@ def calculate_discount(price, discount_percent):
     or if inputs are strings/None. Return 0 for invalid inputs.
     """
     # TODO: Implement logic
-    
+    if price is None: return 0
+    if discount_percent is None: return 0
+
+    return int(price)*int(discount_percent)/100
 
 # Test Case
 print(calculate_discount(100, "10")) # Should return 0 or handle conversion

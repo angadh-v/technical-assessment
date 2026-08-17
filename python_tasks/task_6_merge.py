@@ -4,7 +4,10 @@
 
 def update_inventory(current, updates):
     # TODO: Implement merge logic
-    pass
+    for key in updates.keys():
+        current[key] = updates[key]
+    return current
+    
 
 # Test Case
 current_inv = {'Brakes': 10, 'Oil': 5}

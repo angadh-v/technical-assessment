@@ -4,7 +4,14 @@
 
 def count_categories(categories):
     # TODO: Write your logic here
-    pass
+
+    freq = {}
+    for i in data:
+        if i in freq.keys(): 
+            freq[i] += 1
+        else:
+            freq[i] = 1
+    return freq
 
 # Test Case
 data = ['Brakes', 'Engine', 'Brakes', 'Tools', 'Engine', 'Brakes']

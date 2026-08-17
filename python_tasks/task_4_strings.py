@@ -6,6 +6,8 @@ def format_sku(sku_string):
     Instructions: Convert 'engine-oil-10w30' to 'Engine Oil 10w30'.
     """
     # TODO: Implement logic
-    pass
+    res = sku_string.replace("-", " ")
 
-# Test: format_sku("brake-pads-ceramic") -> "Brake Pads Ceramic"
+    return res.title()
+    
+print(format_sku("brake-pads-ceramic"))

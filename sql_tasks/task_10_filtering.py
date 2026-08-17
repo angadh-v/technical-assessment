@@ -6,7 +6,9 @@ def get_pending_customers():
     
     # Task: Select customer email and order_date where status is 'Pending'.
     query = """
-    -- WRITE YOUR SQL HERE
+    SELECT email, order_date
+    FROM Customers 
+    WHERE status = 'Pending'
     """
     
     cursor.execute(query)
